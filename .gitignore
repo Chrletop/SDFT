@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs and runtime outputs
+*.log
+logs/
+outputs/
+wandb/
+runs/
+
+# Model artifacts
+checkpoints/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Large or private datasets
+data/self_distillation/
+data/agent_eval/
+dataset/
+evaluation/self_distillation/
+evaluation/eval_results/
+*.arrow
+*.parquet
+*.jsonl
+*.zip
+chromedriver
+*.sqlite
+*.db
+
+# Temporary files
+tmp/
+*.tmp
+*.bak
+*.backup_*
+
+# Secrets
+.env
+*.env.local
+secrets.*

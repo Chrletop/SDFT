@@ -225,37 +225,3 @@ bash scripts/runtime/run_grpo_action_train.sh
 ```text
 docs/feishu_train_eval_workflow.md
 ```
-
-## 安全与发布说明
-
-本仓库默认忽略大数据、模型权重、训练输出和日志：
-
-```text
-data/self_distillation/
-data/agent_eval/
-outputs/
-checkpoints/
-models/
-wandb/
-```
-
-请不要提交：
-
-- W&B API key
-- OpenRouter/OpenAI/HuggingFace API key
-- 服务器密码
-- 私有模型权重
-- 大规模训练数据
-
-需要 API key 的脚本应通过环境变量读取，例如：
-
-```bash
-export OPENROUTER_API_KEY=...
-export WANDB_API_KEY=...
-```
-
-发布前检查清单见：
-
-```text
-docs/github_release_checklist.md
-```
